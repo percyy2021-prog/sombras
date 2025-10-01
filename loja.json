@@ -1,0 +1,123 @@
+{
+  "Uniformes": [
+    {"nome": "Uniforme", "preco": 100000, "classe_resistencia": 11, "forca": null, "furtividade": null, "peso": 4},
+    {"nome": "Uniforme +1", "preco": 300000, "classe_resistencia": 12, "forca": null, "furtividade": null, "peso": 4},
+    {"nome": "Uniforme +2", "preco": 500000, "classe_resistencia": 13, "forca": null, "furtividade": null, "peso": 4},
+    {"nome": "Uniforme +3", "preco": 900000, "classe_resistencia": 14, "forca": null, "furtividade": null, "peso": 5},
+    {"nome": "Uniforme M", "preco": 100000, "classe_resistencia": 12, "forca": null, "furtividade": null, "peso": 8},
+    {"nome": "Uniforme M +1", "preco": 500000, "classe_resistencia": 13, "forca": null, "furtividade": null, "peso": 8},
+    {"nome": "Uniforme M +2", "preco": 900000, "classe_resistencia": 14, "forca": null, "furtividade": null, "peso": 8},
+    {"nome": "Uniforme M +3", "preco": 1500000, "classe_resistencia": 15, "forca": null, "furtividade": null, "peso": 8},
+    {"nome": "Uniforme P", "preco": 100000, "classe_resistencia": 17, "forca": 12, "furtividade": null, "peso": 10},
+    {"nome": "Uniforme P +1", "preco": 500000, "classe_resistencia": 18, "forca": 14, "furtividade": null, "peso": 10},
+    {"nome": "Uniforme P +2", "preco": 900000, "classe_resistencia": 19, "forca": 16, "furtividade": null, "peso": 10},
+    {"nome": "Uniforme P +3", "preco": 1500000, "classe_resistencia": 20, "forca": 18, "furtividade": null, "peso": 10}
+  ],
+  "Armas": {
+    "Simples Corpo-a-Corpo": [
+      {"nome": "Adaga", "preco": 20000, "dano": "1d4 perfurante", "peso": 0.5, "propriedades": "Acuidade, leve, arremesso (6/18)", "decepadora": true},
+      {"nome": "Azagaia", "preco": 50000, "dano": "1d6 perfurante", "peso": 1, "propriedades": "Arremesso (9/36)", "decepadora": true},
+      {"nome": "Bordão", "preco": 10000, "dano": "1d6 concussão", "peso": 2, "propriedades": "Versátil (1d8)", "decepadora": false},
+      {"nome": "Foice Curta", "preco": 10000, "dano": "1d4 cortante", "peso": 1, "propriedades": "Leve", "decepadora": true},
+      {"nome": "Lança", "preco": 50000, "dano": "1d6 perfurante", "peso": 1.5, "propriedades": "Arremesso (6/18), Versátil (1d8)", "decepadora": true},
+      {"nome": "Maça", "preco": 40000, "dano": "1d6", "peso": 2, "propriedades": "", "decepadora": false},
+      {"nome": "Machadinha", "preco": 10000, "dano": "1d6 cortante", "peso": 1, "propriedades": "Leve, Arremesso (6/18)", "decepadora": true},
+      {"nome": "Martelo Leve", "preco": 20000, "dano": "1d4 concussão", "peso": 1, "propriedades": "Leve, Arremesso (6/18)", "decepadora": false},
+      {"nome": "Porrete", "preco": 1000, "dano": "1d4 concussão", "peso": 1, "propriedades": "Leve", "decepadora": false}
+    ],
+    "Simples à Distância": [
+      {"nome": "Arco Curto", "preco": 70000, "dano": "1d6 perfurante", "peso": 1, "propriedades": "Munição 24/96, duas mãos", "decepadora": false},
+      {"nome": "Beste Leve", "preco": 70000, "dano": "1d8 perfurante", "peso": 2.5, "propriedades": "Munição 24/96, recarga, duas mãos", "decepadora": false},
+      {"nome": "Dardo", "preco": 500, "dano": "1d4 perfurante", "peso": 0.1, "propriedades": "Acuidade, arremesso 6/18", "decepadora": false},
+      {"nome": "Funda", "preco": 100, "dano": "1d4 concussão", "peso": 0, "propriedades": "Munição 9/36", "decepadora": false}
+    ],
+    "Marciais Corpo-a-Corpo": [
+      {"nome": "Cimitarra", "preco": 50000, "dano": "1d6 cortante", "peso": 1.5, "propriedades": "Acuidade, leve", "decepadora": true},
+      {"nome": "Chicote", "preco": 2000, "dano": "1d4 cortante", "peso": 1.5, "propriedades": "Acuidade, alcance", "decepadora": true},
+      {"nome": "Espada Curta", "preco": 50000, "dano": "1d6 perfurante", "peso": 1, "propriedades": "Acuidade, leve", "decepadora": true},
+      {"nome": "Espada Longa", "preco": 150000, "dano": "1d8 cortante", "peso": 1.5, "propriedades": "Versátil (1d10)", "decepadora": true},
+      {"nome": "Maça Estrela", "preco": 150000, "dano": "1d8 perfurante", "peso": 2, "propriedades": "", "decepadora": true},
+      {"nome": "Machado de Batalha", "preco": 100000, "dano": "1d8 cortante", "peso": 2, "propriedades": "Versátil (1d10)", "decepadora": true},
+      {"nome": "Mangual", "preco": 100000, "dano": "1d8 concussão", "peso": 1, "propriedades": "", "decepadora": false},
+      {"nome": "Martelo de Guerra", "preco": 150000, "dano": "1d8 concussão", "peso": 1, "propriedades": "Versátil (1d10)", "decepadora": false},
+      {"nome": "Picareta de Guerra", "preco": 50000, "dano": "1d8 perfurante", "peso": 1, "propriedades": "", "decepadora": true},
+      {"nome": "Rapieira", "preco": 25000, "dano": "1d8 perfurante", "peso": 1, "propriedades": "Acuidade", "decepadora": true},
+      {"nome": "Tridente", "preco": 100000, "dano": "1d6 perfurante", "peso": 2, "propriedades": "Arremesso 6/18, versátil 1d8", "decepadora": true}
+    ],
+    "Pesadas": [
+      {"nome": "Alabarda", "preco": 100000, "dano": "1d10 cortante", "peso": 3, "propriedades": "Pesada, alcance, duas mãos", "decepadora": true},
+      {"nome": "Clava Grande", "preco": 20000, "dano": "1d8 concussão", "peso": 5, "propriedades": "Pesada, duas mãos", "decepadora": false},
+      {"nome": "Espada Grande", "preco": 150000, "dano": "2d4 perfurante", "peso": 3, "propriedades": "Pesada, duas mãos", "decepadora": true},
+      {"nome": "Glaive", "preco": 70000, "dano": "1d10 cortante", "peso": 3, "propriedades": "Pesada, alcance, duas mãos", "decepadora": true},
+      {"nome": "Lança Longa", "preco": 50000, "dano": "1d10 perfurante", "peso": 4, "propriedades": "Pesada, alcance, duas mãos", "decepadora": true},
+      {"nome": "Machado Grande", "preco": 150000, "dano": "1d12 cortante", "peso": 3.5, "propriedades": "Pesada, duas mãos", "decepadora": true},
+      {"nome": "Malho", "preco": 100000, "dano": "2d4 concussão", "peso": 5, "propriedades": "Pesada, duas mãos", "decepadora": false}
+    ],
+    "Unicas": [
+      {"nome": "Chakram", "preco": 50000, "dano": "1d6 cortante", "peso": 1.5, "propriedades": "Acuidade, leve, arremesso 30/60", "decepadora": true},
+      {"nome": "Odachi", "preco": 150000, "dano": "2d4 cortante", "peso": 3, "propriedades": "Pesada, duas mãos", "decepadora": true},
+      {"nome": "Katana", "preco": 100000, "dano": "1d6 cortante", "peso": 1.5, "propriedades": "Acuidade, leve, versátil 1d8", "decepadora": true},
+      {"nome": "Kunai", "preco": 2000, "dano": "1d4 cort/perf", "peso": 0.5, "propriedades": "Acuidade, leve", "decepadora": true},
+      {"nome": "Kusanagi", "preco": 120000, "dano": "1d6 cortante", "peso": 1.5, "propriedades": "Leve", "decepadora": true},
+      {"nome": "Kusarigama", "preco": 100000, "dano": "1d8 cort/con", "peso": 1, "propriedades": "Acuidade, duas mãos", "decepadora": true},
+      {"nome": "Heavy Kusarigama", "preco": 150000, "dano": "1d10 cort/con", "peso": 1, "propriedades": "Pesada, duas mãos", "decepadora": true},
+      {"nome": "Tachi", "preco": 100000, "dano": "1d10 cortante", "peso": 2.5, "propriedades": "Duas mãos", "decepadora": true},
+      {"nome": "Tessen", "preco": 50000, "dano": "1d6 cortante", "peso": 1, "propriedades": "Acuidade, leve", "decepadora": true},
+      {"nome": "Yumi (Arco)", "preco": 150000, "dano": "1d6 perfurante", "peso": 0.5, "propriedades": "Munição 45/180, pesada, duas mãos", "decepadora": false},
+      {"nome": "Senbon", "preco": 500, "dano": "1d4 perfurante", "peso": 0.1, "propriedades": "Acuidade, arremesso 6/18", "decepadora": false},
+      {"nome": "Shanken", "preco": 500, "dano": "1d4 perfurante", "peso": 0.1, "propriedades": "Acuidade, arremesso 6/18", "decepadora": false},
+      {"nome": "Shuriken", "preco": 500, "dano": "1d4 perfurante", "peso": 0.1, "propriedades": "Acuidade, arremesso 6/18", "decepadora": false},
+      {"nome": "Wakizashi", "preco": 50000, "dano": "1d4 perfurante", "peso": 0.5, "propriedades": "Acuidade, leve", "decepadora": true}
+    ]
+  },
+  "Armas de Fogo": [
+    {"nome": "Baioneta", "preco": 300000, "dano": "2d6 perfurante", "peso": 3, "propriedades": "Versátil (1d4), recarga (ação), duas mãos"},
+    {"nome": "Espingarda Doze", "preco": 200000, "dano": "2d6 perfurante", "peso": 3, "propriedades": "Munição 30/90, pesada, recarga 6, ação, duas mãos"},
+    {"nome": "Espingarda de Dois Canos", "preco": 100000, "dano": "2d6 perfurante", "peso": 2.5, "propriedades": "Munição 30/120, leve, recarga 2, duas mãos, tiro duplo"},
+    {"nome": "Mosquete", "preco": 150000, "dano": "2d6 perfurante", "peso": 5, "propriedades": "Munição 80/220, recarga (ação), duas mãos"},
+    {"nome": "Pistola", "preco": 50000, "dano": "1d8 perfurante", "peso": 1.5, "propriedades": "Munição 30/120, leve, recarga 10"},
+    {"nome": "Pistola de Dois Canos", "preco": 75000, "dano": "2d6 perfurante", "peso": 3, "propriedades": "Munição 30/120, leve, recarga 6, tiro duplo"},
+    {"nome": "Magnum", "preco": 200000, "dano": "2d6 perfurante", "peso": 3, "propriedades": "Munição 50/200, recarga 6, pesado"},
+    {"nome": "Revolver", "preco": 150000, "dano": "2d6 perfurante", "peso": 1.5, "propriedades": "Munição 50/200, recarga 6"},
+    {"nome": "Rifle", "preco": 300000, "dano": "2d6 perfurante", "peso": 20, "propriedades": "Munição 100/400, recarga 5, duas mãos"}
+  ],
+  "Munições": [
+    {"nome": "Bomba de Mão", "preco": 1000, "descricao": "1 ação de arremesso/2d6 de dano de fogo"},
+    {"nome": "Munição Chumbo", "preco": 1000, "descricao": "Para Pistola, Pistola de Dois Canos, Revolver"},
+    {"nome": "Munição Rifle", "preco": 2000, "descricao": "Para Baioneta, Mosquete, Mosquete de Repetição, Magnum"},
+    {"nome": "Munição Doze", "preco": 1500, "descricao": "Para Espingarda Doze, Espingarda de dois canos"},
+    {"nome": "Balas de Funda (20)", "preco": 400, "descricao": "Para Funda"},
+    {"nome": "Flechas (20)", "preco": 1000, "descricao": "Para Yumi, Arco Longo, Arco Curto"},
+    {"nome": "Virotes (20)", "preco": 1000, "descricao": "Para Besta leve, Besta Pesada, Besta de Mão"},
+    {"nome": "Zarabatana (50)", "preco": 1000, "descricao": "Para Zarabatana"}
+  ],
+  "Equipamentos": [
+    {"nome": "Ácido", "preco": 250000, "peso": 0.5},
+    {"nome": "Algemas", "preco": 20000, "peso": 2},
+    {"nome": "Algibeira", "preco": 50000, "peso": 0.5, "capacidade": "15 cm³ sólido/3kg de equipamentos"},
+    {"nome": "Aljava", "preco": 10000, "peso": 0.5},
+    {"nome": "Aríete Portátil", "preco": 4000, "peso": 17.5},
+    {"nome": "Armadilha de Caça", "preco": 5000, "peso": 12.5},
+    {"nome": "Balde", "preco": 500, "peso": 1, "capacidade": "12 litros/15 cm³ sólido"},
+    {"nome": "Baú", "preco": 5000, "peso": 12.5, "capacidade": "3,5 m³/150 kg de equipamentos"},
+    {"nome": "Caixa de Fogo", "preco": 500, "peso": 0.5},
+    {"nome": "Cantil", "preco": 500, "peso": 0.5, "capacidade": "2 litros"},
+    {"nome": "Corda (15 metros)", "preco": 1000, "peso": 5},
+    {"nome": "Corrente (3 metros)", "preco": 5000, "peso": 5},
+    {"nome": "Equipamento de Pescaria", "preco": 1000, "peso": 2},
+    {"nome": "Esferas de Metal (50)", "preco": 1000, "peso": 1},
+    {"nome": "Estrepes (20)", "preco": 1000, "peso": 1},
+    {"nome": "Fechadura", "preco": 10000, "peso": 0.5},
+    {"nome": "Kit de Escalada", "preco": 250000, "peso": 6},
+    {"nome": "Kit de Primeiros-Socorros", "preco": 5000, "peso": 1.5},
+    {"nome": "Lanterna Versátil", "preco": 5000, "peso": 1},
+    {"nome": "Luneta", "preco": 10000, "peso": 0.5},
+    {"nome": "Mochila", "preco": 1000, "peso": 0.1, "capacidade": "30 cm³/15 kg de equipamentos"},
+    {"nome": "Óleo (Frasco)", "preco": 1000, "peso": 0.5},
+    {"nome": "Pé de Cabra", "preco": 2000, "peso": 2.5},
+    {"nome": "Pedra de Amolar", "preco": 500, "peso": 0},
+    {"nome": "Porta Virotes", "preco": 1000, "peso": 0.5},
+    {"nome": "Rações de Viagem (1 dia)", "preco": 500, "peso": 1},
+    {"nome": "Tenda para Duas Pessoas", "preco": 2000, "peso": 10}
+  ]
+}
